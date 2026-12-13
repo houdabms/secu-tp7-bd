@@ -16,11 +16,12 @@ session_start();
 	    
 		<div class="form_group">
 		<label class="fLabel" for="form_id">Id</label>
-		<input class="fField" type="text" id="form_id" name="valId">
+		<input class="fField" type="text" placeholder="Ex: 1..." id="form_id" name="valId">
 		</div>
 		
 		<input class="btn" type="submit" value ="Supprimer" onclick="if (confirm('Etes-vous sûr de vouloir supprimer cet étudiant ?')) 
 			location.href='formDelete.php'">
+		<button type="button" class="btn" onclick="location.href='persons.php'">Annuler</button>
 		
 		 
 	

@@ -47,8 +47,8 @@
 	</tbody>
 </table>
    <div class="container_summary">
-      <span class="row">Total rows: <?php echo $total_rows; ?></span>
-	  <span class="point">Total point: <?php echo number_format($total_points, 1); ?></span>
+      <span class="row">Lignes Totales: <?php echo $total_rows; ?></span>
+	  <span class="point">Total de points: <?php echo number_format($total_points, 1); ?></span>
     </div>
 <div class="btn_container">
 		<button class="add_btn" onclick="location.href='formAdd.php'">Ajouter</button>
